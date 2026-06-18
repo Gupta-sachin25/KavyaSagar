@@ -1,0 +1,35 @@
+body{
+    background:#050816;
+    color:white;
+    font-family:Arial;
+
+    padding:40px;
+}
+
+.profile-header{
+    text-align:center;
+}
+
+.profile-header img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+}
+
+.profile-posts{
+    margin-top:50px;
+
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.profile-card{
+    width:300px;
+
+    background:#111522;
+
+    padding:25px;
+
+    border-radius:20px;
+}
